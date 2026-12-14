@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 149" role="img" aria-label="Recognized event share by period">
+<defs><pattern id="withheld" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M -1 1 L 1 -1 M 0 5 L 5 0 M 4 6 L 6 4" stroke="#000000" stroke-width="1"/></pattern></defs>
+<rect width="100%" height="100%" fill="white"/>
+<text x="15" y="30" font-family="sans-serif" font-size="22">Recognized event share</text>
+<text x="15" y="65" font-family="monospace" font-size="14">2026-11-23</text>
+<rect x="145" y="51" width="438.8" height="18" fill="#009E73"/>
+<text x="606" y="65" font-family="sans-serif" font-size="14">97.5% (780/800 events)</text>
+<text x="15" y="94" font-family="monospace" font-size="14">2026-11-30</text>
+<rect x="145" y="80" width="427.5" height="18" fill="#009E73"/>
+<text x="606" y="94" font-family="sans-serif" font-size="14">95.0% (855/900 events)</text>
+<text x="15" y="123" font-family="monospace" font-size="14">2026-12-07</text>
+<rect x="145" y="109" width="423.4" height="18" fill="#009E73"/>
+<text x="606" y="123" font-family="sans-serif" font-size="14">94.1% (1,035/1,100 events)</text>
+</svg>

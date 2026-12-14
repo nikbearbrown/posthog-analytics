@@ -1,0 +1,149 @@
+{
+  "schema_version": "1.0",
+  "dataset": "synthetic",
+  "as_of": "2026-12-14",
+  "time_basis": "UTC",
+  "series": [
+    {
+      "metric": "active_users",
+      "windows": [
+        {
+          "start": "2026-11-23",
+          "end_exclusive": "2026-11-30",
+          "value": 120
+        },
+        {
+          "start": "2026-11-30",
+          "end_exclusive": "2026-12-07",
+          "value": 140
+        },
+        {
+          "start": "2026-12-07",
+          "end_exclusive": "2026-12-14",
+          "value": 158
+        },
+        {
+          "start": "2026-12-14",
+          "end_exclusive": "2026-12-21",
+          "value": 31
+        }
+      ]
+    },
+    {
+      "metric": "activated_users",
+      "windows": [
+        {
+          "start": "2026-11-23",
+          "end_exclusive": "2026-11-30",
+          "numerator": 38,
+          "denominator": 120
+        },
+        {
+          "start": "2026-11-30",
+          "end_exclusive": "2026-12-07",
+          "numerator": 46,
+          "denominator": 140
+        },
+        {
+          "start": "2026-12-07",
+          "end_exclusive": "2026-12-14",
+          "numerator": 64,
+          "denominator": 158
+        }
+      ]
+    },
+    {
+      "metric": "funnel_completion",
+      "windows": [
+        {
+          "start": "2026-11-23",
+          "end_exclusive": "2026-11-30",
+          "numerator": 19,
+          "denominator": 38
+        },
+        {
+          "start": "2026-11-30",
+          "end_exclusive": "2026-12-07",
+          "numerator": 24,
+          "denominator": 46
+        },
+        {
+          "start": "2026-12-07",
+          "end_exclusive": "2026-12-14",
+          "numerator": 37,
+          "denominator": 64
+        }
+      ]
+    },
+    {
+      "metric": "returning_users",
+      "windows": [
+        {
+          "start": "2026-11-23",
+          "end_exclusive": "2026-11-30",
+          "numerator": 18,
+          "denominator": 57
+        },
+        {
+          "start": "2026-11-30",
+          "end_exclusive": "2026-12-07",
+          "numerator": 22,
+          "denominator": 60
+        },
+        {
+          "start": "2026-12-07",
+          "end_exclusive": "2026-12-14",
+          "numerator": 24,
+          "denominator": 69
+        }
+      ]
+    },
+    {
+      "metric": "known_event_share",
+      "windows": [
+        {
+          "start": "2026-11-23",
+          "end_exclusive": "2026-11-30",
+          "numerator": 780,
+          "denominator": 800
+        },
+        {
+          "start": "2026-11-30",
+          "end_exclusive": "2026-12-07",
+          "numerator": 855,
+          "denominator": 900
+        },
+        {
+          "start": "2026-12-07",
+          "end_exclusive": "2026-12-14",
+          "numerator": 1035,
+          "denominator": 1100
+        }
+      ]
+    },
+    {
+      "metric": "identified_user_share",
+      "windows": [
+        {
+          "start": "2026-11-23",
+          "end_exclusive": "2026-11-30",
+          "numerator": 84,
+          "denominator": 120
+        },
+        {
+          "start": "2026-11-30",
+          "end_exclusive": "2026-12-07",
+          "numerator": 92,
+          "denominator": 140
+        },
+        {
+          "start": "2026-12-07",
+          "end_exclusive": "2026-12-14",
+          "numerator": 103,
+          "denominator": 158
+        }
+      ]
+    }
+  ]
+}
+
