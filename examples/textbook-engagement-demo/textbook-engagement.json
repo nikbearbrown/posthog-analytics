@@ -46,8 +46,8 @@
       "method": "next_page_proxy",
       "status": "reported",
       "visits": 100,
-      "timed_visits": 23,
-      "coverage": 0.23,
+      "timed_visits": 13,
+      "coverage": 0.13,
       "median_seconds": 112
     },
     {

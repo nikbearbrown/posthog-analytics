@@ -25,5 +25,5 @@ Methods are separate. Elapsed or visible time does not establish active reading.
 | Page | Method | Median seconds | Timed / visits | Coverage |
 | --- | --- | ---: | ---: | ---: |
 | sample-intro | posthog_duration | 97 | 75 / 100 | 75.0% |
-| sample-intro | next_page_proxy | 112 | 23 / 100 | 23.0% |
+| sample-intro | next_page_proxy | 112 | 13 / 100 | 13.0% |
 | sample-exercise | posthog_duration | withheld | — | — |
