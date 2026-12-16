@@ -1,0 +1,63 @@
+{
+  "dataset": "synthetic",
+  "book_id": "sample-textbook",
+  "start": "2026-08-01",
+  "end_exclusive": "2027-01-01",
+  "minimum_cell": 10,
+  "duration_cap_seconds": 1800,
+  "navigation": {
+    "status": "reported",
+    "denominator": 180,
+    "moves": {
+      "next": {
+        "count": 81,
+        "share": 0.45
+      },
+      "skip_forward": {
+        "count": 39,
+        "share": 0.21666666666666667
+      },
+      "back": {
+        "count": 31,
+        "share": 0.17222222222222222
+      },
+      "same_page": {
+        "count": 17,
+        "share": 0.09444444444444444
+      },
+      "unclassified": {
+        "count": 12,
+        "share": 0.06666666666666667
+      }
+    }
+  },
+  "pages": [
+    {
+      "page_id": "sample-intro",
+      "method": "posthog_duration",
+      "status": "reported",
+      "visits": 100,
+      "timed_visits": 75,
+      "coverage": 0.75,
+      "median_seconds": 97
+    },
+    {
+      "page_id": "sample-intro",
+      "method": "next_page_proxy",
+      "status": "reported",
+      "visits": 100,
+      "timed_visits": 23,
+      "coverage": 0.23,
+      "median_seconds": 112
+    },
+    {
+      "page_id": "sample-exercise",
+      "method": "posthog_duration",
+      "status": "withheld",
+      "visits": null,
+      "timed_visits": null,
+      "coverage": null,
+      "median_seconds": null
+    }
+  ]
+}
