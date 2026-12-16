@@ -8,7 +8,7 @@
   "moves": {"next": 81, "skip_forward": 39, "back": 31, "same_page": 17, "unclassified": 12},
   "pages": [
     {"page_id": "sample-intro", "method": "posthog_duration", "visits": 100, "timed_visits": 75, "median_seconds": 97},
-    {"page_id": "sample-intro", "method": "next_page_proxy", "visits": 100, "timed_visits": 23, "median_seconds": 112},
+    {"page_id": "sample-intro", "method": "next_page_proxy", "visits": 100, "timed_visits": 13, "median_seconds": 112},
     {"page_id": "sample-exercise", "method": "posthog_duration", "visits": 28, "timed_visits": 3, "median_seconds": 123}
   ]
 }

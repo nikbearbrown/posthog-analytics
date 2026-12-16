@@ -52,6 +52,7 @@ def report(data, k=10):
     require(isinstance(data["pages"], list), "Expected a list of page aggregates")
     pages = []
     seen = set()
+    elapsed = {}
     for row in data["pages"]:
         keys(row, ("page_id", "method", "visits", "timed_visits", "median_seconds"))
         page, method = identifier(row["page_id"]), row["method"]
@@ -63,11 +64,24 @@ def report(data, k=10):
         require((timed == 0 and median is None) or
                 (timed > 0 and type(median) in (float, int) and math.isfinite(median) and 0 <= median <= cap),
                 "Median must be valid, within cutoff, and absent if no visits were timed")
+        if method != "active_visible":
+            elapsed.setdefault(page, []).append((visits, timed))
         allow = data["complete"] and timed >= k and (visits == timed or visits - timed >= k)
         pages.append({"page_id": page, "method": method,
                       "status": "reported" if allow else "withheld" if data["complete"] else "incomplete",
                       "visits": visits if allow else None, "timed_visits": timed if allow else None,
                       "coverage": timed / visits if allow else None, "median_seconds": median if allow else None})
+    protected = set()
+    for page, rows in elapsed.items():
+        if len(rows) == 2:
+            (visits, sdk), (proxy_visits, proxy) = rows
+            require(visits == proxy_visits, "Elapsed methods must share the page visit denominator")
+            require(sdk + proxy <= visits, "Disjoint elapsed timings exceed all page visits")
+            if 0 < visits - sdk - proxy < k:
+                protected.add(page)
+    for p in pages:
+        if p["page_id"] in protected and p["method"] != "active_visible" and p["status"] == "reported":
+            p.update(status="withheld", visits=None, timed_visits=None, coverage=None, median_seconds=None)
     return {"dataset": data["dataset"], "book_id": book, "start": str(start), "end_exclusive": str(end),
             "minimum_cell": k, "duration_cap_seconds": cap, "navigation": navigation, "pages": pages}
 
