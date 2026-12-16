@@ -44,3 +44,9 @@ For a real-data pilot, use a verified project and an approved product-scoped **a
 - [Figma comparison board](https://www.figma.com/design/BIviBC72NonSwplZHaxIEi?node-id=1-25): view the same designs on five canvases.
 
 For each chart, start with the question, cohort and denominator. Use the Okabe–Ito categorical palette; show incomplete and withheld values with text and distinct shapes or patterns, not as zeros. The mockups use a separate synthetic design dataset. The example report above shows what the CLI produces today.
+
+## Textbook navigation and dwell
+
+Use the [volunteer implementation guide](docs/textbook-engagement.md) to audit historical events and add stable page metadata for future logging. The separate aggregate-only CLI reports reading-order transitions, median durations by method, and timing coverage. It does not access production or require credentials.
+
+    python3 scripts/textbook_engagement.py --input examples/synthetic-textbook-engagement.json --output /tmp/textbook-engagement-demo

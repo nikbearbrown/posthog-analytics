@@ -1,6 +1,6 @@
 ---
 name: posthog-analytics
-description: Analyze authorized aggregate PostHog data for engagement, activation, funnels, retention and instrumentation quality. Generates local reports; does not access raw events or administer PostHog.
+description: Analyze authorized aggregate PostHog data for engagement, activation, funnels, retention, textbook navigation and dwell, and instrumentation quality. Generates local reports; does not access raw events or administer PostHog.
 ---
 
 # PostHog Analytics
@@ -15,3 +15,7 @@ description: Analyze authorized aggregate PostHog data for engagement, activatio
 ## Visualization workflow
 
 Use the [synthetic SVG comparison gallery](examples/visualization-mockups/README.md) and its Figma board to choose how to communicate a metric. Keep the observed-user and reconciled-roster denominators separate. Do not put real exports into either design example. Label charts with the question, cohort, UTC window, denominator, and suppression/incomplete status; use Okabe–Ito and do not rely on color alone. The [CLI example report](examples/demo-report/report.md) is a separate synthetic output, not the source of the mockup data.
+
+## Textbook navigation and dwell
+
+For page-to-page movement or duration, follow the [textbook engagement guide](docs/textbook-engagement.md). First audit historical project/cohort coverage and page order. Keep SDK durations and next-page estimates separate; untimed final visits stay unknown. For future capture, add stable book/page IDs without duplicating page views. Run the aggregate-only `scripts/textbook_engagement.py` on a synthetic fixture or approved aggregate export.
